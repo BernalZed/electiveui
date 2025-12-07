@@ -28,16 +28,16 @@ public class Body extends javax.swing.JFrame {
         setResizable(false);
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel1.setBackground(new java.awt.Color(79, 93, 117));
+        jPanel1.setBackground(new java.awt.Color(2, 51, 65));
 
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Pictures/Logo-removebg-preview.png"))); // NOI18N
 
         jLabel2.setFont(new java.awt.Font("Segoe UI Black", 0, 89)); // NOI18N
-        jLabel2.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel2.setForeground(new java.awt.Color(252, 245, 227));
         jLabel2.setText("Inkei");
 
-        jLabel4.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
-        jLabel4.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel4.setFont(new java.awt.Font("Lucida Sans", 0, 10)); // NOI18N
+        jLabel4.setForeground(new java.awt.Color(252, 245, 227));
         jLabel4.setText("\"Sa Mall, walang ‘rest day’, kundi ‘sale day’!\"");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
@@ -45,35 +45,35 @@ public class Body extends javax.swing.JFrame {
         jPanel1Layout.setHorizontalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
+                .addGap(33, 33, 33)
                 .addComponent(jLabel1)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(jLabel4)
-                    .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGap(20, 20, 20)
-                        .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 233, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addContainerGap(17, Short.MAX_VALUE))
+                    .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 233, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(58, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addContainerGap()
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jLabel1)
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
                         .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 73, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jLabel4)))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                        .addComponent(jLabel4))
+                    .addComponent(jLabel1))
+                .addContainerGap(24, Short.MAX_VALUE))
         );
 
-        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 400, 110));
+        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 440, 130));
 
-        jPanel2.setBackground(new java.awt.Color(239, 131, 84));
+        jPanel2.setBackground(new java.awt.Color(253, 94, 2));
 
         Employee.setBackground(new java.awt.Color(239, 131, 84));
-        Employee.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
-        Employee.setText("EMPLOYEE");
+        Employee.setFont(new java.awt.Font("Lucida Sans", 1, 14)); // NOI18N
+        Employee.setForeground(new java.awt.Color(0, 0, 0));
+        Employee.setText("Employee");
         Employee.setBorder(null);
         Employee.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -82,8 +82,9 @@ public class Body extends javax.swing.JFrame {
         });
 
         Stocks.setBackground(new java.awt.Color(239, 131, 84));
-        Stocks.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
-        Stocks.setText("STOCKS");
+        Stocks.setFont(new java.awt.Font("Lucida Sans", 1, 14)); // NOI18N
+        Stocks.setForeground(new java.awt.Color(0, 0, 0));
+        Stocks.setText("Stocks");
         Stocks.setBorder(null);
         Stocks.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -92,7 +93,8 @@ public class Body extends javax.swing.JFrame {
         });
 
         LogOut.setBackground(new java.awt.Color(239, 131, 84));
-        LogOut.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        LogOut.setFont(new java.awt.Font("Lucida Sans", 1, 14)); // NOI18N
+        LogOut.setForeground(new java.awt.Color(0, 0, 0));
         LogOut.setText("Log Out");
         LogOut.setBorder(null);
         LogOut.addActionListener(new java.awt.event.ActionListener() {
@@ -102,7 +104,8 @@ public class Body extends javax.swing.JFrame {
         });
 
         AddNewAccount.setBackground(new java.awt.Color(239, 131, 84));
-        AddNewAccount.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        AddNewAccount.setFont(new java.awt.Font("Lucida Sans", 1, 14)); // NOI18N
+        AddNewAccount.setForeground(new java.awt.Color(0, 0, 0));
         AddNewAccount.setText("Add New Account");
         AddNewAccount.setBorder(null);
         AddNewAccount.addActionListener(new java.awt.event.ActionListener() {
@@ -116,33 +119,29 @@ public class Body extends javax.swing.JFrame {
         jPanel2Layout.setHorizontalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel2Layout.createSequentialGroup()
-                .addGap(50, 50, 50)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(Employee)
-                    .addComponent(AddNewAccount))
-                .addGap(63, 63, 63)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(Stocks)
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
-                        .addComponent(LogOut)
-                        .addGap(10, 10, 10)))
-                .addContainerGap(44, Short.MAX_VALUE))
+                .addGap(150, 150, 150)
+                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addComponent(AddNewAccount, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(Stocks, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(LogOut, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(Employee, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap(159, Short.MAX_VALUE))
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel2Layout.createSequentialGroup()
-                .addGap(21, 21, 21)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(Employee)
-                    .addComponent(Stocks))
-                .addGap(28, 28, 28)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(LogOut)
-                    .addComponent(AddNewAccount))
-                .addContainerGap(44, Short.MAX_VALUE))
+                .addGap(20, 20, 20)
+                .addComponent(Employee)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(AddNewAccount)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(Stocks)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(LogOut)
+                .addContainerGap(34, Short.MAX_VALUE))
         );
 
-        getContentPane().add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 100, 400, 150));
+        getContentPane().add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 130, 440, 140));
 
         pack();
         setLocationRelativeTo(null);

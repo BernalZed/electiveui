@@ -50,9 +50,10 @@ public class Cart extends javax.swing.JFrame {
         setDefaultCloseOperation(javax.swing.WindowConstants.DO_NOTHING_ON_CLOSE);
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel1.setBackground(new java.awt.Color(79, 93, 117));
+        jPanel1.setBackground(new java.awt.Color(2, 51, 65));
 
-        Back.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        Back.setFont(new java.awt.Font("Lucida Sans", 0, 14)); // NOI18N
+        Back.setForeground(new java.awt.Color(0, 0, 0));
         Back.setText("BACK");
         Back.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -67,26 +68,26 @@ public class Cart extends javax.swing.JFrame {
         jPanel1Layout.setHorizontalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
-                .addContainerGap()
+                .addGap(31, 31, 31)
                 .addComponent(Back)
-                .addGap(324, 324, 324)
+                .addGap(299, 299, 299)
                 .addComponent(jLabel3)
-                .addContainerGap(536, Short.MAX_VALUE))
+                .addContainerGap(542, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(jLabel3, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 109, Short.MAX_VALUE)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
-                .addContainerGap(34, Short.MAX_VALUE)
-                .addComponent(Back, javax.swing.GroupLayout.PREFERRED_SIZE, 52, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(23, 23, 23))
-            .addComponent(jLabel3, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(Back)
+                .addContainerGap())
         );
 
         getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 1110, -1));
 
-        jPanel2.setBackground(new java.awt.Color(239, 131, 84));
+        jPanel2.setBackground(new java.awt.Color(253, 94, 2));
 
-        Cart.setFont(new java.awt.Font("Times New Roman", 1, 24)); // NOI18N
+        Cart.setFont(new java.awt.Font("Lucida Sans", 0, 14)); // NOI18N
         Cart.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
 
@@ -108,10 +109,12 @@ public class Cart extends javax.swing.JFrame {
         jScrollPane1.setViewportView(Cart);
 
         jLabel1.setFont(new java.awt.Font("Times New Roman", 1, 24)); // NOI18N
+        jLabel1.setForeground(new java.awt.Color(0, 0, 0));
         jLabel1.setText("Total Amount:");
 
         jLabel2.setFont(new java.awt.Font("Times New Roman", 1, 24)); // NOI18N
 
+        ConfirmPayment.setForeground(new java.awt.Color(0, 0, 0));
         ConfirmPayment.setText("Confirm Payment");
         ConfirmPayment.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
